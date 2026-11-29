@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "tiles": [
-    "FOOD",
-    "FUDGE",
-    "CHERRY",
-    "HEM",
-    "DARN",
-    "SKIRT",
-    "NUTS",
-    "BAR",
-    "MUSIC",
-    "BELL",
-    "MATE",
-    "BORDER",
-    "BLAST",
-    "PATCH",
-    "RIM",
-    "SEVEN"
+    "MANTICORE",
+    "BURPEE",
+    "ZOOLOGIST",
+    "GRIFFIN",
+    "FARTHING",
+    "HILL",
+    "BELCHER",
+    "CRUNCH",
+    "MOUNTAIN CLIMBER",
+    "DISAPPOINT",
+    "CENT",
+    "BEAR CRAWL",
+    "SOU",
+    "DEMEANING",
+    "SIMPSON",
+    "PITTANCE"
   ],
-  "fetched_at": "2026-11-28T08:10:03.048Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-11-28.json"
+  "fetched_at": "2026-11-29T08:10:02.060Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-11-29.json"
 }
