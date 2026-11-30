@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "tiles": [
-    "MANTICORE",
-    "BURPEE",
-    "ZOOLOGIST",
-    "GRIFFIN",
-    "FARTHING",
-    "HILL",
-    "BELCHER",
-    "CRUNCH",
-    "MOUNTAIN CLIMBER",
-    "DISAPPOINT",
-    "CENT",
-    "BEAR CRAWL",
-    "SOU",
-    "DEMEANING",
-    "SIMPSON",
-    "PITTANCE"
+    "SWAN",
+    "BANDIT",
+    "RACCOON",
+    "CITY",
+    "HAWK",
+    "STAGE",
+    "ROBIN",
+    "DUMPSTER",
+    "SPORTS",
+    "MOVE",
+    "SCUBA",
+    "STYLE",
+    "PEDDLE",
+    "OPINION",
+    "ZORRO",
+    "VEND"
   ],
-  "fetched_at": "2026-11-29T08:10:02.060Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-11-29.json"
+  "fetched_at": "2026-11-30T08:10:06.094Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-11-30.json"
 }

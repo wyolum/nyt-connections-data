@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "tiles": [
+    "ION",
+    "LEAF",
+    "TRAFFIC",
+    "STEM",
+    "THUMB",
+    "CAP",
+    "ANTHER",
+    "SKIM",
+    "BUD",
+    "GILLS",
+    "FLIP",
+    "PILOT",
+    "UMA",
+    "UV",
+    "IGER",
+    "SPORES"
+  ],
+  "fetched_at": "2026-11-30T08:10:07.344Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-07.json"
+}
