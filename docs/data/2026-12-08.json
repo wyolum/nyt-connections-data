@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "tiles": [
+    "CRANE",
+    "CUPID",
+    "CALCULATOR",
+    "PLATEAU",
+    "GRIND",
+    "ELEVATOR",
+    "STRAIN",
+    "FORKLIFT",
+    "MEASURE",
+    "REACH",
+    "SPOONERISM",
+    "TELEPHONE",
+    "ATM",
+    "BREW",
+    "STRETCH",
+    "POUR"
+  ],
+  "fetched_at": "2026-12-01T08:10:07.906Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-08.json"
+}
