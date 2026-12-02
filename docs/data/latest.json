@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "tiles": [
-    "BEAN",
-    "XL",
-    "TV",
-    "WASHER",
-    "DVR",
-    "CHI",
-    "NME",
-    "SEQUIN",
-    "TINSEL",
-    "NV",
-    "MO",
-    "TABLET",
-    "CD",
-    "QT",
-    "PC",
-    "LP"
+    "LOTION",
+    "BASKET",
+    "HOSE",
+    "AGAIN",
+    "BALLOON",
+    "PLOTZ",
+    "OVER",
+    "HAMMOCK",
+    "SHED",
+    "TRACTOR",
+    "BURNER",
+    "ANEW",
+    "PARCELLS",
+    "ONCE MORE",
+    "BIRDBATH",
+    "SANDBAGS"
   ],
-  "fetched_at": "2026-12-01T08:10:06.653Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-01.json"
+  "fetched_at": "2026-12-02T05:32:52.586Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-02.json"
 }

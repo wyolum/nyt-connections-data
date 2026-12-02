@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "tiles": [
+    "GANDER",
+    "STRING",
+    "SCALES",
+    "FINS",
+    "BULL",
+    "GOOSE",
+    "MASK",
+    "BILLY",
+    "RAM",
+    "TANK",
+    "LOOK",
+    "PUTTY",
+    "PEEP",
+    "LION",
+    "REGULATOR",
+    "GLANCE"
+  ],
+  "fetched_at": "2026-12-02T05:32:53.838Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-09.json"
+}
