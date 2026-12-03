@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "tiles": [
-    "LOTION",
-    "BASKET",
-    "HOSE",
-    "AGAIN",
-    "BALLOON",
-    "PLOTZ",
-    "OVER",
-    "HAMMOCK",
-    "SHED",
-    "TRACTOR",
-    "BURNER",
-    "ANEW",
-    "PARCELLS",
-    "ONCE MORE",
-    "BIRDBATH",
-    "SANDBAGS"
+    "WASHINGTON",
+    "SCRAMBLE",
+    "SAW NOTHING",
+    "RAN MADLY",
+    "DOODLE",
+    "ANIME",
+    "EYE",
+    "FRY",
+    "PYRAMID",
+    "TAXES",
+    "DEVIL",
+    "PIT",
+    "CHOW",
+    "BOIL",
+    "EAGLE",
+    "LAB"
   ],
-  "fetched_at": "2026-12-02T05:32:52.586Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-02.json"
+  "fetched_at": "2026-12-03T08:10:03.421Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-03.json"
 }
