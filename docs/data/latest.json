@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "tiles": [
-    "WASHINGTON",
-    "SCRAMBLE",
-    "SAW NOTHING",
-    "RAN MADLY",
-    "DOODLE",
-    "ANIME",
-    "EYE",
-    "FRY",
-    "PYRAMID",
-    "TAXES",
-    "DEVIL",
-    "PIT",
-    "CHOW",
-    "BOIL",
-    "EAGLE",
-    "LAB"
+    "THROWN",
+    "RANK",
+    "CAST",
+    "RATING",
+    "ORDER",
+    "LIEU",
+    "RIPE",
+    "CLASS",
+    "JAWN",
+    "FUNKY",
+    "FAMILY",
+    "RUNTIME",
+    "FOUL",
+    "SYNOPSIS",
+    "CANNES",
+    "KINGDOM"
   ],
-  "fetched_at": "2026-12-03T08:10:03.421Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-03.json"
+  "fetched_at": "2026-12-04T16:43:38.332Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-04.json"
 }
