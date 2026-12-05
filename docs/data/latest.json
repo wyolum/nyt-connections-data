@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "tiles": [
-    "THROWN",
-    "RANK",
-    "CAST",
-    "RATING",
-    "ORDER",
-    "LIEU",
-    "RIPE",
-    "CLASS",
-    "JAWN",
-    "FUNKY",
-    "FAMILY",
-    "RUNTIME",
-    "FOUL",
-    "SYNOPSIS",
-    "CANNES",
-    "KINGDOM"
+    "JACK",
+    "LINE",
+    "PORTABLE",
+    "MAC",
+    "POD",
+    "PAD",
+    "COCKPIT",
+    "PHONE",
+    "CUSHION",
+    "BUSTER",
+    "AIRLOCK",
+    "ALABAMA CITY",
+    "CALDER SCULPTURE",
+    "INSULATE",
+    "BUB",
+    "THRUSTER"
   ],
-  "fetched_at": "2026-12-04T16:43:38.332Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-04.json"
+  "fetched_at": "2026-12-05T08:10:01.747Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-05.json"
 }

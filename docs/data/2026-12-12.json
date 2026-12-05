@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "tiles": [
+    "URCHIN",
+    "SAKE",
+    "SINISTER",
+    "HEDGEHOG",
+    "GOOD",
+    "VERMOUTH",
+    "HIGHBROW",
+    "PORT",
+    "GORILLA",
+    "BENEFIT",
+    "LEFT",
+    "INTEREST",
+    "DIAGNOSE",
+    "PLUMBER",
+    "WEST",
+    "TOMB RAIDER"
+  ],
+  "fetched_at": "2026-12-05T08:10:02.938Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-12.json"
+}
