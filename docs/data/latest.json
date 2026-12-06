@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "tiles": [
-    "JACK",
-    "LINE",
-    "PORTABLE",
-    "MAC",
-    "POD",
-    "PAD",
-    "COCKPIT",
-    "PHONE",
-    "CUSHION",
-    "BUSTER",
-    "AIRLOCK",
-    "ALABAMA CITY",
-    "CALDER SCULPTURE",
-    "INSULATE",
-    "BUB",
-    "THRUSTER"
+    "TEAPOT",
+    "FIGHTER",
+    "LETTER",
+    "STAMP",
+    "ADDRESS",
+    "SIGNATURE",
+    "LEGAL",
+    "TABLOID",
+    "DISPATCH",
+    "WATER COOLER",
+    "CALLING CARD",
+    "SMARTS",
+    "GRAPEVINE",
+    "COMMUNICATION",
+    "HALLMARK",
+    "MISSIVE"
   ],
-  "fetched_at": "2026-12-05T08:10:01.747Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-05.json"
+  "fetched_at": "2026-12-06T08:10:02.043Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-06.json"
 }
