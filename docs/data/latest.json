@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "tiles": [
-    "TEAPOT",
-    "FIGHTER",
-    "LETTER",
-    "STAMP",
-    "ADDRESS",
-    "SIGNATURE",
-    "LEGAL",
-    "TABLOID",
-    "DISPATCH",
-    "WATER COOLER",
-    "CALLING CARD",
-    "SMARTS",
-    "GRAPEVINE",
-    "COMMUNICATION",
-    "HALLMARK",
-    "MISSIVE"
+    "ION",
+    "LEAF",
+    "TRAFFIC",
+    "STEM",
+    "THUMB",
+    "CAP",
+    "ANTHER",
+    "SKIM",
+    "BUD",
+    "GILLS",
+    "FLIP",
+    "PILOT",
+    "UMA",
+    "UV",
+    "IGER",
+    "SPORES"
   ],
-  "fetched_at": "2026-12-06T08:10:02.043Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-06.json"
+  "fetched_at": "2026-12-07T08:10:04.556Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-07.json"
 }
