@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "tiles": [
+    "WHISK",
+    "WATER",
+    "WHIP",
+    "CREAM",
+    "BEAT",
+    "METAL",
+    "RIDE",
+    "BIRDCAGE",
+    "SLINKY",
+    "METER",
+    "HITTER",
+    "AUTO",
+    "RHYTHM",
+    "BRACES",
+    "WHEELS",
+    "TEMPO"
+  ],
+  "fetched_at": "2026-12-08T08:10:03.272Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-15.json"
+}

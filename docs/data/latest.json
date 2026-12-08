@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "tiles": [
-    "ION",
-    "LEAF",
-    "TRAFFIC",
-    "STEM",
-    "THUMB",
-    "CAP",
-    "ANTHER",
-    "SKIM",
-    "BUD",
-    "GILLS",
-    "FLIP",
-    "PILOT",
-    "UMA",
-    "UV",
-    "IGER",
-    "SPORES"
+    "CRANE",
+    "CUPID",
+    "CALCULATOR",
+    "PLATEAU",
+    "GRIND",
+    "ELEVATOR",
+    "STRAIN",
+    "FORKLIFT",
+    "MEASURE",
+    "REACH",
+    "SPOONERISM",
+    "TELEPHONE",
+    "ATM",
+    "BREW",
+    "STRETCH",
+    "POUR"
   ],
-  "fetched_at": "2026-12-07T08:10:04.556Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-07.json"
+  "fetched_at": "2026-12-08T08:10:02.058Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-08.json"
 }
