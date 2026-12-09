@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "tiles": [
-    "CRANE",
-    "CUPID",
-    "CALCULATOR",
-    "PLATEAU",
-    "GRIND",
-    "ELEVATOR",
-    "STRAIN",
-    "FORKLIFT",
-    "MEASURE",
-    "REACH",
-    "SPOONERISM",
-    "TELEPHONE",
-    "ATM",
-    "BREW",
-    "STRETCH",
-    "POUR"
+    "GANDER",
+    "STRING",
+    "SCALES",
+    "FINS",
+    "BULL",
+    "GOOSE",
+    "MASK",
+    "BILLY",
+    "RAM",
+    "TANK",
+    "LOOK",
+    "PUTTY",
+    "PEEP",
+    "LION",
+    "REGULATOR",
+    "GLANCE"
   ],
-  "fetched_at": "2026-12-08T08:10:02.058Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-08.json"
+  "fetched_at": "2026-12-09T08:10:01.458Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-09.json"
 }
