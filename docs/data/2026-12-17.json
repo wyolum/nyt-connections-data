@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "tiles": [
+    "OVERLOOK",
+    "HOPSCOTCH",
+    "KNITTING NEEDLES",
+    "REDRUM",
+    "JINX",
+    "MISS",
+    "TYPEWRITER",
+    "TWINS",
+    "MAHJONG TILES",
+    "GREAT MINDS",
+    "SKIP",
+    "VIRGIN",
+    "SAME",
+    "FRYE",
+    "TAP SHOES",
+    "OMIT"
+  ],
+  "fetched_at": "2026-12-10T08:10:03.056Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-17.json"
+}
