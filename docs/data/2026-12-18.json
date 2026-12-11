@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "tiles": [
+    "SONIC",
+    "BAND",
+    "MONKEY",
+    "HORSE",
+    "BARS",
+    "TAILS",
+    "TACKS",
+    "KNUCKLES",
+    "AUDIO",
+    "CUFFS",
+    "RINGS",
+    "COLLAR",
+    "ACOUSTIC",
+    "BEAM",
+    "LAPELS",
+    "PHONIC"
+  ],
+  "fetched_at": "2026-12-11T08:10:03.541Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-18.json"
+}

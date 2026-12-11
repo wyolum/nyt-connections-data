@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "tiles": [
-    "SHOEBOX",
-    "NO DOUBT",
-    "MINIFIG",
-    "SUBLIME",
-    "BRICK",
-    "RANCID",
-    "TOTALLY",
-    "DISAPPEAR",
-    "GARBAGE",
-    "TOASTER",
-    "MEATLOAF",
-    "GERMS",
-    "SURE",
-    "PEPLUM",
-    "POISON",
-    "INDEED"
+    "DELICATE",
+    "DOTTED",
+    "GINGER",
+    "COUNT",
+    "GROSS",
+    "GENT",
+    "PATENT",
+    "WHOLE",
+    "LORD",
+    "MARKED",
+    "CAUTIOUS",
+    "HALF",
+    "EIGHTH",
+    "DUKE",
+    "OBVIOUS",
+    "EARL"
   ],
-  "fetched_at": "2026-12-10T08:10:01.819Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-10.json"
+  "fetched_at": "2026-12-11T08:10:02.259Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-11.json"
 }
