@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-19",
+  "tiles": [
+    "GREEN",
+    "FISH",
+    "COMMON",
+    "AQUARIUM",
+    "ARIEL",
+    "FILTER",
+    "QUAD",
+    "LEG",
+    "FERRET",
+    "TAG",
+    "CANCEL",
+    "FUMBLE",
+    "STICKER",
+    "SQUARE",
+    "ROOT",
+    "CAPTION"
+  ],
+  "fetched_at": "2026-12-12T08:10:02.889Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-19.json"
+}

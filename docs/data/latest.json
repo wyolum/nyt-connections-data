@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "tiles": [
-    "DELICATE",
-    "DOTTED",
-    "GINGER",
-    "COUNT",
-    "GROSS",
-    "GENT",
-    "PATENT",
-    "WHOLE",
-    "LORD",
-    "MARKED",
-    "CAUTIOUS",
-    "HALF",
-    "EIGHTH",
-    "DUKE",
-    "OBVIOUS",
-    "EARL"
+    "URCHIN",
+    "SAKE",
+    "SINISTER",
+    "HEDGEHOG",
+    "GOOD",
+    "VERMOUTH",
+    "HIGHBROW",
+    "PORT",
+    "GORILLA",
+    "BENEFIT",
+    "LEFT",
+    "INTEREST",
+    "DIAGNOSE",
+    "PLUMBER",
+    "WEST",
+    "TOMB RAIDER"
   ],
-  "fetched_at": "2026-12-11T08:10:02.259Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-11.json"
+  "fetched_at": "2026-12-12T08:10:01.626Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-12.json"
 }
