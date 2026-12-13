@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "tiles": [
-    "URCHIN",
-    "SAKE",
-    "SINISTER",
-    "HEDGEHOG",
-    "GOOD",
-    "VERMOUTH",
-    "HIGHBROW",
-    "PORT",
-    "GORILLA",
-    "BENEFIT",
-    "LEFT",
-    "INTEREST",
-    "DIAGNOSE",
-    "PLUMBER",
-    "WEST",
-    "TOMB RAIDER"
+    "SAFETY",
+    "SCREEN",
+    "CHEERIO",
+    "BEER",
+    "BUBBLE BATH",
+    "PEACE",
+    "SWIMMING",
+    "WHITECAP",
+    "COVER",
+    "LATER",
+    "SKI",
+    "CAPPUCCINO",
+    "DISGUISE",
+    "NIGHT VISION",
+    "FRONT",
+    "TOODLES"
   ],
-  "fetched_at": "2026-12-12T08:10:01.626Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-12.json"
+  "fetched_at": "2026-12-13T08:10:01.058Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-13.json"
 }
