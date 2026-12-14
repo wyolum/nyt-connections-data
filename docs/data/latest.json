@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "tiles": [
-    "SAFETY",
-    "SCREEN",
-    "CHEERIO",
-    "BEER",
-    "BUBBLE BATH",
-    "PEACE",
-    "SWIMMING",
-    "WHITECAP",
-    "COVER",
-    "LATER",
-    "SKI",
-    "CAPPUCCINO",
-    "DISGUISE",
-    "NIGHT VISION",
-    "FRONT",
-    "TOODLES"
+    "PSHAW",
+    "PLAINTIFF",
+    "PARER",
+    "POOH",
+    "DIRECTORY",
+    "MYRRH",
+    "FRANKINCENSE",
+    "PESTLE",
+    "SAGE",
+    "SIEVE",
+    "HARRUMPH",
+    "PALO SANTO",
+    "CANDIDE",
+    "SANDALWOOD",
+    "MANDOLINE",
+    "BAH"
   ],
-  "fetched_at": "2026-12-13T08:10:01.058Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-13.json"
+  "fetched_at": "2026-12-14T08:10:01.459Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-14.json"
 }
