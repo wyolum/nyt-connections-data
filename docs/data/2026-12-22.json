@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "tiles": [
+    "BUTTON",
+    "HOT",
+    "CROSS",
+    "MOON",
+    "HOOK",
+    "FIELD",
+    "KNOB",
+    "SNAP",
+    "HANDLE",
+    "SWITCH",
+    "RIM",
+    "ADDRESS",
+    "JAB",
+    "SLIDER",
+    "TACKLE",
+    "UPPERCUT"
+  ],
+  "fetched_at": "2026-12-15T08:10:03.322Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-22.json"
+}

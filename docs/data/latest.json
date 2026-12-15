@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "tiles": [
-    "PSHAW",
-    "PLAINTIFF",
-    "PARER",
-    "POOH",
-    "DIRECTORY",
-    "MYRRH",
-    "FRANKINCENSE",
-    "PESTLE",
-    "SAGE",
-    "SIEVE",
-    "HARRUMPH",
-    "PALO SANTO",
-    "CANDIDE",
-    "SANDALWOOD",
-    "MANDOLINE",
-    "BAH"
+    "WHISK",
+    "WATER",
+    "WHIP",
+    "CREAM",
+    "BEAT",
+    "METAL",
+    "RIDE",
+    "BIRDCAGE",
+    "SLINKY",
+    "METER",
+    "HITTER",
+    "AUTO",
+    "RHYTHM",
+    "BRACES",
+    "WHEELS",
+    "TEMPO"
   ],
-  "fetched_at": "2026-12-14T08:10:01.459Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-14.json"
+  "fetched_at": "2026-12-15T08:10:02.056Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-15.json"
 }
