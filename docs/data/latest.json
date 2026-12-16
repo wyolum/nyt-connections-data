@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "tiles": [
-    "WHISK",
-    "WATER",
-    "WHIP",
-    "CREAM",
-    "BEAT",
-    "METAL",
-    "RIDE",
-    "BIRDCAGE",
-    "SLINKY",
-    "METER",
-    "HITTER",
-    "AUTO",
-    "RHYTHM",
-    "BRACES",
-    "WHEELS",
-    "TEMPO"
+    "WAYNE'S",
+    "WORLD",
+    "PARTY",
+    "TIME",
+    "GALAXY",
+    "VARIETY",
+    "BAND",
+    "LESSONS",
+    "WIRED",
+    "KART",
+    "TAPIRS",
+    "TEAM",
+    "RESEEDS",
+    "SQUAD",
+    "ESQUIRE",
+    "BROS."
   ],
-  "fetched_at": "2026-12-15T08:10:02.056Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-15.json"
+  "fetched_at": "2026-12-16T08:10:01.395Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-16.json"
 }

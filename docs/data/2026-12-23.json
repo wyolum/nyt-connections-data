@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-23",
+  "tiles": [
+    "HAN",
+    "CUT",
+    "WON",
+    "TANG",
+    "YUAN",
+    "JACK",
+    "SONG",
+    "GRAPE",
+    "CLEMENT",
+    "TRACK",
+    "YEN",
+    "NUMBER",
+    "RICK",
+    "ORANG",
+    "INDIANA",
+    "DONG"
+  ],
+  "fetched_at": "2026-12-16T08:10:02.505Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-23.json"
+}
