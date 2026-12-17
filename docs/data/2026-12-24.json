@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "tiles": [
+    "CHAPTER",
+    "SCORE",
+    "VOLUME",
+    "PERIOD",
+    "MASSAGE",
+    "AREA",
+    "KNEAD",
+    "CLOCKWISE",
+    "PROOF",
+    "ULTRASOUND",
+    "STAGE",
+    "ANGLE",
+    "INSPIRATIONAL",
+    "BAKE",
+    "LENGTH",
+    "PHASE"
+  ],
+  "fetched_at": "2026-12-17T08:10:02.924Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-24.json"
+}

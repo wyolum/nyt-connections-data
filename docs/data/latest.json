@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "tiles": [
-    "WAYNE'S",
-    "WORLD",
-    "PARTY",
-    "TIME",
-    "GALAXY",
-    "VARIETY",
-    "BAND",
-    "LESSONS",
-    "WIRED",
-    "KART",
-    "TAPIRS",
-    "TEAM",
-    "RESEEDS",
-    "SQUAD",
-    "ESQUIRE",
-    "BROS."
+    "OVERLOOK",
+    "HOPSCOTCH",
+    "KNITTING NEEDLES",
+    "REDRUM",
+    "JINX",
+    "MISS",
+    "TYPEWRITER",
+    "TWINS",
+    "MAHJONG TILES",
+    "GREAT MINDS",
+    "SKIP",
+    "VIRGIN",
+    "SAME",
+    "FRYE",
+    "TAP SHOES",
+    "OMIT"
   ],
-  "fetched_at": "2026-12-16T08:10:01.395Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-16.json"
+  "fetched_at": "2026-12-17T08:10:01.784Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-17.json"
 }
