@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "tiles": [
+    "LOG",
+    "JAM",
+    "HAYWIRE",
+    "RECORD",
+    "SCRAPE",
+    "SCRATCH",
+    "SCREEN",
+    "SAMPLE",
+    "MIX",
+    "FIX",
+    "GRATE",
+    "EUROPE",
+    "AMICABLE",
+    "PICKLE",
+    "LOOP",
+    "POKER"
+  ],
+  "fetched_at": "2026-12-20T08:10:02.306Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-27.json"
+}
