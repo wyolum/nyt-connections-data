@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "tiles": [
-    "KING",
-    "CHIPMUNK",
-    "CRAYON",
-    "DINGHY",
-    "LINER",
-    "DENTIST",
-    "ANGEL",
-    "DUGOUT",
-    "CLIPPER",
-    "MOUND",
-    "STAIN",
-    "RAM",
-    "NICKEL",
-    "BULLPEN",
-    "GLOSS",
-    "BLEACHERS"
+    "RABBIT",
+    "BRIDGE",
+    "WORM",
+    "GRUB",
+    "STRADDLE",
+    "FOX",
+    "PIKE",
+    "NECK",
+    "SPLIT",
+    "STRINGS",
+    "PIGEON",
+    "CHOW",
+    "TUCK",
+    "NOSH",
+    "PEGS",
+    "EATS"
   ],
-  "fetched_at": "2026-12-20T08:10:01.141Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-20.json"
+  "fetched_at": "2026-12-21T08:10:03.579Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-21.json"
 }
