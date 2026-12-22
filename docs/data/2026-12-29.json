@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "tiles": [
+    "CARPET",
+    "GRAVITY",
+    "OBJECTIVITY",
+    "CHERRY",
+    "HEIRLOOM",
+    "PLUM",
+    "ROMA",
+    "BEEFSTEAK",
+    "GRAPE",
+    "TRADITION",
+    "MOANA",
+    "BIRDMAN",
+    "GENE",
+    "PARASITE",
+    "ORANGE",
+    "SURNAME"
+  ],
+  "fetched_at": "2026-12-22T08:10:05.232Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-29.json"
+}
