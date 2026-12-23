@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "tiles": [
-    "BUTTON",
-    "HOT",
-    "CROSS",
-    "MOON",
-    "HOOK",
-    "FIELD",
-    "KNOB",
-    "SNAP",
-    "HANDLE",
-    "SWITCH",
-    "RIM",
-    "ADDRESS",
-    "JAB",
-    "SLIDER",
-    "TACKLE",
-    "UPPERCUT"
+    "HAN",
+    "CUT",
+    "WON",
+    "TANG",
+    "YUAN",
+    "JACK",
+    "SONG",
+    "GRAPE",
+    "CLEMENT",
+    "TRACK",
+    "YEN",
+    "NUMBER",
+    "RICK",
+    "ORANG",
+    "INDIANA",
+    "DONG"
   ],
-  "fetched_at": "2026-12-22T08:10:04.052Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-22.json"
+  "fetched_at": "2026-12-23T08:10:01.557Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-23.json"
 }
