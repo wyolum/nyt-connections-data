@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "tiles": [
-    "HAN",
-    "CUT",
-    "WON",
-    "TANG",
-    "YUAN",
-    "JACK",
-    "SONG",
-    "GRAPE",
-    "CLEMENT",
-    "TRACK",
-    "YEN",
-    "NUMBER",
-    "RICK",
-    "ORANG",
-    "INDIANA",
-    "DONG"
+    "CHAPTER",
+    "SCORE",
+    "VOLUME",
+    "PERIOD",
+    "MASSAGE",
+    "AREA",
+    "KNEAD",
+    "CLOCKWISE",
+    "PROOF",
+    "ULTRASOUND",
+    "STAGE",
+    "ANGLE",
+    "INSPIRATIONAL",
+    "BAKE",
+    "LENGTH",
+    "PHASE"
   ],
-  "fetched_at": "2026-12-23T08:10:01.557Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-23.json"
+  "fetched_at": "2026-12-24T08:10:04.807Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-24.json"
 }

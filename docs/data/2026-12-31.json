@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "tiles": [
+    "MIDNIGHT",
+    "BALL DROP",
+    "RAVE REVIEW",
+    "CHEERIO",
+    "HEY YA",
+    "ROYAL",
+    "HOP TO IT",
+    "GET BUSY",
+    "DISCO FRIES",
+    "ONION RING",
+    "MILKSHAKE",
+    "POWDER",
+    "DONUT",
+    "ROBIN'S EGG",
+    "BAGEL",
+    "CRAZY IN LOVE"
+  ],
+  "fetched_at": "2026-12-24T08:10:05.957Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-31.json"
+}
