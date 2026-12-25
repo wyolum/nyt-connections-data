@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-01",
+  "tiles": [
+    "FRESH",
+    "START",
+    "CLEAN",
+    "SLATE",
+    "RESET",
+    "LEGEND",
+    "SCALE",
+    "TALES",
+    "STEAL",
+    "STOP",
+    "BRIGHT",
+    "COMPASS",
+    "LAP",
+    "CRISP",
+    "LEAST",
+    "INSET"
+  ],
+  "fetched_at": "2026-12-25T08:10:03.477Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-01.json"
+}
