@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-02",
+  "tiles": [
+    "BUDDY",
+    "BUMBLE",
+    "MINI",
+    "COOPER",
+    "HONEY",
+    "COOKIE",
+    "CARPENTER",
+    "TIP",
+    "BABY",
+    "BOBBLE",
+    "MASON",
+    "LUTHIER",
+    "BLOW",
+    "SWEAR",
+    "JOINER",
+    "MUFF"
+  ],
+  "fetched_at": "2026-12-26T08:10:02.665Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-02.json"
+}
