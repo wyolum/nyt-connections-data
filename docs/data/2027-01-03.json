@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-03",
+  "tiles": [
+    "JUICE",
+    "COIN",
+    "FAME",
+    "CAMEO",
+    "GALA",
+    "SILHOUETTE",
+    "PUNCH",
+    "EMPIRE",
+    "JAZZ",
+    "GLEE",
+    "RECEPTION",
+    "SPICE",
+    "BALL",
+    "NASHVILLE",
+    "MUG SHOT",
+    "BANQUET"
+  ],
+  "fetched_at": "2026-12-27T08:10:02.584Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-03.json"
+}

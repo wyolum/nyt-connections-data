@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "tiles": [
-    "BOB",
-    "FRY",
-    "NON",
-    "NOD",
-    "TOT",
-    "MOM",
-    "BOP",
-    "DIS",
-    "BLUE",
-    "SKIN",
-    "UN",
-    "BOUNCE",
-    "SKINNY",
-    "ANTI",
-    "BOYFRIEND",
-    "CHIP"
+    "LOG",
+    "JAM",
+    "HAYWIRE",
+    "RECORD",
+    "SCRAPE",
+    "SCRATCH",
+    "SCREEN",
+    "SAMPLE",
+    "MIX",
+    "FIX",
+    "GRATE",
+    "EUROPE",
+    "AMICABLE",
+    "PICKLE",
+    "LOOP",
+    "POKER"
   ],
-  "fetched_at": "2026-12-26T08:10:01.607Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-26.json"
+  "fetched_at": "2026-12-27T08:10:01.267Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-27.json"
 }
