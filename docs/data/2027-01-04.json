@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-04",
+  "tiles": [
+    "TRADE SECRET",
+    "LITHIUM",
+    "OPEN",
+    "SMELLS LIKE TEEN SPIRIT",
+    "IN BLOOM",
+    "BUTTON",
+    "BATTLE AXE",
+    "POLLY",
+    "SPOT",
+    "BACHELOR'S DEGREE",
+    "FLUFFY",
+    "DRY CELL",
+    "FLOWERING",
+    "RECHARGEABLE",
+    "BLOSSOMING",
+    "WHISKERS"
+  ],
+  "fetched_at": "2026-12-28T08:10:02.565Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-04.json"
+}

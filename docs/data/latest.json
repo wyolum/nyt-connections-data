@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "tiles": [
-    "LOG",
-    "JAM",
-    "HAYWIRE",
-    "RECORD",
-    "SCRAPE",
-    "SCRATCH",
-    "SCREEN",
-    "SAMPLE",
-    "MIX",
-    "FIX",
-    "GRATE",
-    "EUROPE",
-    "AMICABLE",
-    "PICKLE",
-    "LOOP",
-    "POKER"
+    "MOBILE",
+    "HOOP",
+    "BEAD",
+    "STUD",
+    "FLOSS",
+    "DROP",
+    "BRACE",
+    "PIÑATA",
+    "NEEDLE",
+    "CHANDELIER",
+    "TEAR",
+    "FABRIC",
+    "STRUT",
+    "MISTLETOE",
+    "POST",
+    "GLOBULE"
   ],
-  "fetched_at": "2026-12-27T08:10:01.267Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-27.json"
+  "fetched_at": "2026-12-28T08:10:01.441Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-28.json"
 }
