@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-05",
+  "tiles": [
+    "FROST",
+    "KITCHEN",
+    "ICE",
+    "CHILL",
+    "OLDS",
+    "LOUNGE",
+    "RELAX",
+    "POPE",
+    "SNOW",
+    "EASY",
+    "STUDY",
+    "HALL",
+    "GLAZE",
+    "BAT",
+    "BREATHE",
+    "DECORATE"
+  ],
+  "fetched_at": "2026-12-29T08:10:06.998Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-05.json"
+}
