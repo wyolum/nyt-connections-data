@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "tiles": [
-    "CARPET",
-    "GRAVITY",
-    "OBJECTIVITY",
-    "CHERRY",
-    "HEIRLOOM",
-    "PLUM",
-    "ROMA",
-    "BEEFSTEAK",
-    "GRAPE",
-    "TRADITION",
-    "MOANA",
-    "BIRDMAN",
-    "GENE",
-    "PARASITE",
-    "ORANGE",
-    "SURNAME"
+    "SUPERSONIC",
+    "MAN",
+    "OUT OF",
+    "YOU",
+    "DOUGH",
+    "MINUS",
+    "DOGS",
+    "LIGHTNING",
+    "TIGRIS",
+    "FURIOUS",
+    "PHILLY",
+    "WIGHT",
+    "SANS",
+    "SKYE",
+    "METEORIC",
+    "LACKING"
   ],
-  "fetched_at": "2026-12-29T08:10:05.893Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-29.json"
+  "fetched_at": "2026-12-30T08:10:04.343Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-30.json"
 }
