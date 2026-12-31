@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-07",
+  "tiles": [
+    "CHAMPAGNE",
+    "CLUELESS",
+    "HOOD",
+    "JUNO",
+    "AMERICAN PIE",
+    "LOST",
+    "RUSHMORE",
+    "HURRICANE",
+    "BOLDER",
+    "RAINIER",
+    "THROWN",
+    "KASHMIR",
+    "WHITNEY",
+    "EERIE",
+    "FREE BIRD",
+    "STUMPED"
+  ],
+  "fetched_at": "2026-12-31T08:10:03.157Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-07.json"
+}
