@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "tiles": [
-    "MIDNIGHT",
-    "BALL DROP",
-    "RAVE REVIEW",
-    "CHEERIO",
-    "HEY YA",
-    "ROYAL",
-    "HOP TO IT",
-    "GET BUSY",
-    "DISCO FRIES",
-    "ONION RING",
-    "MILKSHAKE",
-    "POWDER",
-    "DONUT",
-    "ROBIN'S EGG",
-    "BAGEL",
-    "CRAZY IN LOVE"
+    "FRESH",
+    "START",
+    "CLEAN",
+    "SLATE",
+    "RESET",
+    "LEGEND",
+    "SCALE",
+    "TALES",
+    "STEAL",
+    "STOP",
+    "BRIGHT",
+    "COMPASS",
+    "LAP",
+    "CRISP",
+    "LEAST",
+    "INSET"
   ],
-  "fetched_at": "2026-12-31T08:10:01.872Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2026-12-31.json"
+  "fetched_at": "2027-01-01T08:10:01.305Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-01.json"
 }

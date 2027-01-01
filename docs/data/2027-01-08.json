@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-08",
+  "tiles": [
+    "HAM",
+    "LET",
+    "KING",
+    "EAR",
+    "CATCH",
+    "MUG",
+    "HELLO",
+    "BETH",
+    "INCOMING",
+    "JUMP",
+    "THINK FAST",
+    "MOVE",
+    "EMOTE",
+    "CAPTURE",
+    "HEADS UP",
+    "OVERACT"
+  ],
+  "fetched_at": "2027-01-01T08:10:02.581Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-08.json"
+}
