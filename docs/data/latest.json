@@ -1,23 +1,23 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "tiles": [
-    "FRESH",
-    "START",
-    "CLEAN",
-    "SLATE",
-    "RESET",
-    "LEGEND",
-    "SCALE",
-    "TALES",
-    "STEAL",
-    "STOP",
-    "BRIGHT",
-    "COMPASS",
-    "LAP",
-    "CRISP",
-    "LEAST",
-    "INSET"
+    "BUDDY",
+    "BUMBLE",
+    "MINI",
+    "COOPER",
+    "HONEY",
+    "COOKIE",
+    "CARPENTER",
+    "TIP",
+    "BABY",
+    "BOBBLE",
+    "MASON",
+    "LUTHIER",
+    "BLOW",
+    "SWEAR",
+    "JOINER",
+    "MUFF"
   ],
-  "fetched_at": "2027-01-01T08:10:01.305Z",
-  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-01.json"
+  "fetched_at": "2027-01-02T08:10:03.731Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-02.json"
 }

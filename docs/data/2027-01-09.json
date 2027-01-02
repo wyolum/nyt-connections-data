@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-09",
+  "tiles": [
+    "BEAM",
+    "ARMCHAIR",
+    "SPRING",
+    "FLAG",
+    "STEM",
+    "EMBOSS",
+    "SEAL",
+    "NOTEHEAD",
+    "GLOW",
+    "FLOW",
+    "FLASH",
+    "MOTTO",
+    "ANTHEM",
+    "ISSUE",
+    "MISCHIEF",
+    "GLARE"
+  ],
+  "fetched_at": "2027-01-02T08:10:05.034Z",
+  "source": "https://www.nytimes.com/svc/connections/v2/2027-01-09.json"
+}
